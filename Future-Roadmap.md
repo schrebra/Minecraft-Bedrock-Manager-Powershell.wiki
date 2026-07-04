@@ -3,3 +3,11 @@
 - [ ] Add copy button next to IP address - will copy to clipboard.
 - [ ] Update status and Version panels can be merged into one panel.
 - [ ] Move ini file to C:\Bedrock directory
+- [ ] Scheduled Restarts "Restart every 12 hours" or "Restart at 4:00 AM daily"
+- [ ] Pre-Restart Warnings: sending in-game warnings to players say Server restarting in 5 minutes... before a scheduled restart or update.
+- [ ] CLI version of manager
+- [ ] Force only to use ipv4 and disable ipv6
+- [ ] Resolve file locks when server crash recovery is executed. add 5 second delay between the detection of crash and the start of a new process
+- [ ] Clean bedrock server console logs every 24 hours
+- [ ] CPU pin bedrock_server.exe to high to prevent micro stutters
+- [ ] Add new panel for players connected to server
