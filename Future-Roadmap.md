@@ -2,3 +2,4 @@
 - [ ] Hash individually backed up files and upon restore verify restore matches backup.
 - [ ] Add copy button next to IP address - will copy to clipboard.
 - [ ] Update status and Version panels can be merged into one panel.
+- [ ] Move ini file to C:\Bedrock directory
