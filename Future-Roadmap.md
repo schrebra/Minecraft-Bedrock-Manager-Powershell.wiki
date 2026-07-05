@@ -1,8 +1,7 @@
 - [ ] Create automatic backup upon detecting new update. Automatically shut down server, backup, apply update, start server.
-- [ ] Hash individually backed up files and upon restore verify restore matches backup.
-- [ ] Add copy button next to IP address - will copy to clipboard.
+- [X] Hash individually backed up files and upon restore verify restore matches backup.
 - [ ] Update status and Version panels can be merged into one panel.
-- [ ] Move ini file to C:\Bedrock directory
+- [X] Move ini file to C:\Bedrock directory
 - [ ] Scheduled Restarts "Restart every 12 hours" or "Restart at 4:00 AM daily"
 - [ ] Pre-Restart Warnings: sending in-game warnings to players say Server restarting in 5 minutes... before a scheduled restart or update.
 - [ ] CLI version of manager
