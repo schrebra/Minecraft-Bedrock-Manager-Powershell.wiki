@@ -1,4 +1,4 @@
-- [ ] Create automatic backup upon detecting new update. Automatically shut down server, backup, apply update, start server.
+- [X] Create automatic backup upon detecting new update. Automatically shut down server, backup, apply update, start server.
 - [X] Hash individually backed up files and upon restore verify restore matches backup.
 - [ ] Update status and Version panels can be merged into one panel.
 - [X] Move ini file to C:\Bedrock directory
